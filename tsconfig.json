@@ -1,0 +1,26 @@
+{
+  // Visit https://aka.ms/tsconfig to read more about this file
+  "compilerOptions": {
+   
+    "rootDir": "./src",
+    "outDir": "./dist",
+
+    "target": "ES2019",
+    "module": "CommonJS",
+    "moduleResolution": "Node",
+
+    "strict": true,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+
+    /* ===============================
+       Build Output
+       =============================== */
+    "sourceMap": true,
+
+    
+    "skipLibCheck": true
+  },
+  "include": ["src/**/*"],
+  "exclude": ["node_modules", "dist"]
+}
